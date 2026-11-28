@@ -16,6 +16,7 @@ Examples:
 - `cards/poring.png`
 - `create/male.png` / `create/female.png` / `create/hexagon.png`
 - `scenes/prontera.png` / `scenes/field.png`
+- `intro/hero_first_jobs_field.jpg` / `intro/hero_loop.mp4` / `intro/cover_9x16.png` (Brief portraits, covers, and the looping hero also live under `intro/`)
 
 Filenames are lowercase with underscores, matching the bot tags `[มอน: poring]`, `[การ์ด: peco_peco]`, `[ฉาก: prontera]`.
 
